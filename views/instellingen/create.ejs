@@ -107,6 +107,15 @@
       <input name="authDomain" value="<%= create.authDomain %>" placeholder="auth.example.com" autocomplete="off">
       <span class="hint"><%= t("create.authDomainHint") %></span>
     </label>
+    <label class="set-toggle">
+      <span>
+        <strong><%= t("create.lockNavigation") %></strong>
+        <small><%= t("create.lockNavigationHint") %></small>
+      </span>
+      <input type="hidden" name="lockNavigation" value="0">
+      <input type="checkbox" name="lockNavigation" value="1" <%= create.lockNavigation ? "checked" : "" %>>
+    </label>
+    <p class="hint"><%= t("create.autoCloseHint") %></p>
     <div class="settings-note">
       <% if (webhookExample) { %>
       <p class="hint"><%= t("create.webhookExample", { url: webhookExample }) %></p>
